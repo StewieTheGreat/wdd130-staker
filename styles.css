@@ -1,0 +1,68 @@
+/* Placeholder styles for Sam Staker's site.
+   Colors and fonts will be updated when Sam sends his site plan.
+   Ruthwik and Alex: link this same file on your pages. */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #1f2a38;
+  color: #ffffff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 20px 30px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #1f2a38;
+}
+
+section a {
+  display: inline-block;
+  background-color: #1f2a38;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #1f2a38;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+}
